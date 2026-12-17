@@ -1,0 +1,23 @@
+{
+  "Name": "Eeg Data For \"Conversation Electrified: Erp Correlates Of Speech Act Recognition In Underspecified Utterances\"",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Version": "1.0.0",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Gisladottir, Rosa",
+    "Levinson, Stephen",
+    "Chwilla, Dorothee"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/13003",
+      "DOI": "10.5281/zenodo.13003",
+      "Version": "1"
+    }
+  ],
+  "EthicsApprovals": [
+    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+  ],
+  "DatasetDOI": "10.5281/zenodo.13003"
+}
