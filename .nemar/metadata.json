@@ -1,49 +1,15 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Eeg Data For \"Conversation Electrified: Erp Correlates Of Speech Act Recognition In Underspecified Utterances\"",
+  "description": "Raw EEG recordings from an experiment on event-related potential (ERP) correlates of speech act recognition in underspecified conversational utterances. The dataset comprises 42 recordings totaling about 28.6 hours, organized in BIDS format under the task label 'speechact'. It is a redistribution of a previously published open-access dataset.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Gisladottir, Rosa": {},
     "Levinson, Stephen": {},
     "Chwilla, Dorothee": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.13003",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001801",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001801",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Eeg Data For \"Conversation Electrified: Erp Correlates Of Speech Act Recognition In Underspecified Utterances\"",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "6.90 GB (86 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".html",
-    ".json",
-    ".md",
-    ".tsv",
-    ".vhdr",
-    ".vmrk"
-  ],
-  "description": "Raw EEG recordings accompanying a study of event-related potential (ERP) correlates of speech act recognition in underspecified conversational utterances. The dataset comprises 42 recording files totaling about 28.6 hours. It supports investigation of how the brain recognizes speech acts in conversation.",
   "keywords": [
     {
       "term": "EEG"
@@ -64,5 +30,40 @@
       "term": "language comprehension"
     }
   ],
-  "source_hash": "24409b529e169e0257a7d24337a9d754bf01f9152744f6b361f0d5a64eebafd0"
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.13003",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001801",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001801",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "6.90 GB (86 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "4018402e527638edc829236fe5c4878db29b3c746536e045480b726b08bfd481"
 }
