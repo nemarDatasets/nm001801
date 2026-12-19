@@ -1,2 +1,5 @@
+1.0.1 2026-12-19
+  - Relabeled task-rest to task-speechact to match the ERP speech-act recognition experiment.
+
 1.0.0 2026-12-17
   - Initial BIDS conversion from 10.5281/zenodo.13003.
