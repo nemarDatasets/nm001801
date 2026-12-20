@@ -17,7 +17,6 @@
     }
   ],
   "EthicsApprovals": [
-    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
-  ],
-  "DatasetDOI": "10.5281/zenodo.13003"
+    "Ethics approval and participant consent are not explicitly documented in the Zenodo source record; this BIDS conversion collected no new human data."
+  ]
 }
