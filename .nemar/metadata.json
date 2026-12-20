@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Eeg Data For \"Conversation Electrified: Erp Correlates Of Speech Act Recognition In Underspecified Utterances\"",
-  "description": "EEG recordings from 42 participants collected to study event-related potential (ERP) correlates of speech act recognition in underspecified conversational utterances. The dataset is a BIDS conversion of a Zenodo record and includes event markers from the original recordings alongside each EEG file.",
+  "description": "Continuous EEG recorded with a Brain Products system (36 channels, 500 Hz) while participants listened to and responded to speech-act stimuli. The dataset supports research on ERP correlates of speech act recognition in underspecified utterances during conversation. It is a BIDS conversion of a Zenodo deposit, with source BrainVision markers remapped during conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -65,5 +65,6 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e78d34309891942d092a55af0306d4195d3952077a35afb3b88f627371446a42"
+  "methods_description": "EEG was recorded with a Brain Products system in BrainVision format, using 36 channels at a 500 Hz sampling rate. Participants listened to and responded to speech-act stimuli. Source BrainVision event markers were remapped during BIDS conversion.",
+  "source_hash": "ff4ee08dd830da2c918085f5b68fe9e9dcf84f56df4b916a2f21e8422769662e"
 }
