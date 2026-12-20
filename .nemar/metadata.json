@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Eeg Data For \"Conversation Electrified: Erp Correlates Of Speech Act Recognition In Underspecified Utterances\"",
-  "description": "Raw EEG recordings from an experiment on event-related potential (ERP) correlates of speech act recognition in underspecified conversational utterances. The dataset comprises 42 recordings totaling about 28.6 hours, organized in BIDS format under the task label 'speechact'. It is a redistribution of a previously published open-access dataset.",
+  "description": "EEG recordings from 42 participants collected to study event-related potential (ERP) correlates of speech act recognition in underspecified conversational utterances. The dataset is a BIDS conversion of a Zenodo record and includes event markers from the original recordings alongside each EEG file.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,10 +24,10 @@
       "term": "pragmatics"
     },
     {
-      "term": "conversation"
+      "term": "language comprehension"
     },
     {
-      "term": "language comprehension"
+      "term": "conversation"
     }
   ],
   "related_identifiers": [
@@ -65,5 +65,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "4018402e527638edc829236fe5c4878db29b3c746536e045480b726b08bfd481"
+  "source_hash": "e78d34309891942d092a55af0306d4195d3952077a35afb3b88f627371446a42"
 }
