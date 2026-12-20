@@ -1,3 +1,6 @@
+1.0.2	2026-12-20
+	- Expand README.md, document trial_type/value marker mapping in events.json, fix task-speechact in BrainVision headers, and align participants.json.
+
 1.0.1 2026-12-19
   - Relabeled task-rest to task-speechact to match the ERP speech-act recognition experiment.
 
