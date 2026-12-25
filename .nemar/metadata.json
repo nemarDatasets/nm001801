@@ -1,8 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Eeg Data For \"Conversation Electrified: Erp Correlates Of Speech Act Recognition In Underspecified Utterances\"",
-  "description": "Continuous EEG recorded with a Brain Products system (36 channels, 500 Hz) while participants listened to and responded to speech-act stimuli. The dataset supports research on ERP correlates of speech act recognition in underspecified utterances during conversation. It is a BIDS conversion of a Zenodo deposit, with source BrainVision markers remapped during conversion.",
+  "title": "EEG data for \"Conversation electrified: ERP correlates of speech act recognition in underspecified utterances\"",
+  "description": "Continuous EEG recordings from 42 Dutch-speaking participants who listened to short spoken two-utterance dialogues and judged which speech act (answer, offer, or declination) the second speaker performed. The dataset supports investigation of ERP correlates of speech act recognition in underspecified utterances during conversation. Data are provided in BIDS format, converted from BrainVision recordings.",
+  "methods_description": "EEG was recorded with 35 actiCap active electrodes plus a vertical EOG electrode at 500 Hz, referenced online to the left mastoid. Participants heard 126 experimental dialogues after 18 practice items and indicated with a mouse click whether the second speaker was answering, offering, or declining.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,10 +25,10 @@
       "term": "pragmatics"
     },
     {
-      "term": "language comprehension"
+      "term": "conversation"
     },
     {
-      "term": "conversation"
+      "term": "language comprehension"
     }
   ],
   "related_identifiers": [
@@ -44,6 +45,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm001801",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0120068",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -65,6 +71,5 @@
     ".vmrk",
     ".yml"
   ],
-  "methods_description": "EEG was recorded with a Brain Products system in BrainVision format, using 36 channels at a 500 Hz sampling rate. Participants listened to and responded to speech-act stimuli. Source BrainVision event markers were remapped during BIDS conversion.",
-  "source_hash": "ff4ee08dd830da2c918085f5b68fe9e9dcf84f56df4b916a2f21e8422769662e"
+  "source_hash": "c9b9cec11611f46385760d2c0af01f2adc7725215468e1a121fea97cd6ed5fb7"
 }
