@@ -1,8 +1,17 @@
-1.0.2	2026-12-20
-	- Expand README.md, document trial_type/value marker mapping in events.json, fix task-speechact in BrainVision headers, and align participants.json.
+1.0.3	2026-12-25
+  - Restored the source marker codes in every .vmrk file and in the value column of every events.tsv; earlier versions held recording-specific sequence numbers there.
+  - Documented every trial_type and value in events.json and README.md; codes that the source does not describe are marked as such.
+  - Corrected the DataFile and MarkerFile lines of all 42 .vhdr files to the task-speechact file names.
+  - Rewrote README.md in full, including the stimuli, file layout and derivatives folder.
+  - Added the ethics statement from the associated paper, the source title, the official licence text and the recording reference, filter and cap fields.
+  - Typed the vEOG channel as VEOG and regenerated derivatives/neuralreport/.
 
-1.0.1 2026-12-19
+1.0.2	2026-12-20
+  - Corrected the DataFile lines of the .vmrk files to the task-speechact names and aligned participants.json with participants.tsv.
+  - The .vhdr references and the marker documentation were not corrected in this version; see 1.0.3.
+
+1.0.1	2026-12-19
   - Relabeled task-rest to task-speechact to match the ERP speech-act recognition experiment.
 
-1.0.0 2026-12-17
+1.0.0	2026-12-17
   - Initial BIDS conversion from 10.5281/zenodo.13003.

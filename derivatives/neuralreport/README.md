@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Eeg Data For "Conversation Electrified: Erp Correlates Of Speech Act Recognition In Underspecified Utterances"`.
+Automated signal quality and feasibility summary for `EEG data for "Conversation electrified: ERP correlates of speech act recognition in underspecified utterances"`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

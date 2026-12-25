@@ -1,8 +1,8 @@
 {
-  "Name": "Eeg Data For \"Conversation Electrified: Erp Correlates Of Speech Act Recognition In Underspecified Utterances\"",
+  "Name": "EEG data for \"Conversation electrified: ERP correlates of speech act recognition in underspecified utterances\"",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "License": "CC-BY-4.0",
   "Authors": [
     "Gisladottir, Rosa",
@@ -17,6 +17,10 @@
     }
   ],
   "EthicsApprovals": [
-    "Ethics approval and participant consent are not explicitly documented in the Zenodo source record; this BIDS conversion collected no new human data."
+    "The study was approved by the Ethische Commissie Gedragswetenschappelijk Onderzoek at Radboud University Nijmegen. Participants gave written informed consent according to the Declaration of Helsinki prior to the study and were paid 8 Euro per hour for their participation."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.13003",
+    "Gisladottir RS, Chwilla DJ, Levinson SC (2015). Conversation Electrified: ERP Correlates of Speech Act Recognition in Underspecified Utterances. PLoS ONE 10(3): e0120068. https://doi.org/10.1371/journal.pone.0120068"
   ]
 }

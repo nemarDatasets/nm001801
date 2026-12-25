@@ -34,4 +34,4 @@ Oz	EEG	µV	0.015915494309189534	250.0	ElectroEncephaloGram	500.0	good	n/a
 Pz	EEG	µV	0.015915494309189534	250.0	ElectroEncephaloGram	500.0	good	n/a
 Cz	EEG	µV	0.015915494309189534	250.0	ElectroEncephaloGram	500.0	good	n/a
 Fz	EEG	µV	0.015915494309189534	250.0	ElectroEncephaloGram	500.0	good	n/a
-vEOG	EEG	µV	0.015915494309189534	250.0	ElectroEncephaloGram	500.0	good	n/a
+vEOG	VEOG	µV	0.015915494309189534	250.0	Electrode below the left eye	500.0	good	n/a
