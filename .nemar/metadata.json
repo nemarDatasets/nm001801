@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG data for \"Conversation electrified: ERP correlates of speech act recognition in underspecified utterances\"",
-  "description": "Continuous EEG recordings from 42 Dutch-speaking participants who listened to short spoken two-utterance dialogues and judged which speech act (answer, offer, or declination) the second speaker performed. The dataset supports investigation of ERP correlates of speech act recognition in underspecified utterances during conversation. Data are provided in BIDS format, converted from BrainVision recordings.",
-  "methods_description": "EEG was recorded with 35 actiCap active electrodes plus a vertical EOG electrode at 500 Hz, referenced online to the left mastoid. Participants heard 126 experimental dialogues after 18 practice items and indicated with a mouse click whether the second speaker was answering, offering, or declining.",
+  "description": "Continuous EEG recordings from 42 Dutch-speaking participants who listened to short spoken two-utterance dialogues and judged which speech act (answer, offer, or declination) the second speaker performed. The dataset supports investigation of the neural time course of speech act recognition in underspecified utterances. Data were converted from BrainVision to BIDS and include event markers for target utterance onset and conditions.",
+  "methods_description": "EEG was recorded at 500 Hz with 35 actiCap active EEG electrodes and one vertical EOG electrode, referenced online to the left mastoid, with an amplifier band of about 0.016-250 Hz. Participants heard 126 experimental dialogues after 18 practice items and indicated with a mouse click whether the second speaker was answering, offering or declining.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,10 +25,10 @@
       "term": "pragmatics"
     },
     {
-      "term": "conversation"
+      "term": "language comprehension"
     },
     {
-      "term": "language comprehension"
+      "term": "spoken dialogue"
     }
   ],
   "related_identifiers": [
@@ -71,5 +71,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "c9b9cec11611f46385760d2c0af01f2adc7725215468e1a121fea97cd6ed5fb7"
+  "source_hash": "5d4b2c0eaec42285190ef4bf89219a4c708d032f8b05cdad0913c31bd2a391a1"
 }
