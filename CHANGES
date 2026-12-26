@@ -1,3 +1,7 @@
+1.0.4	2026-12-26
+  - Calculated RecordingDuration from the sample count in all 42 EEG files. The earlier values gave the time of the last sample, 0.002 seconds shorter.
+  - Added a worked example in README.md showing how two earlier marker numbers correspond to source codes.
+
 1.0.3	2026-12-25
   - Restored the source marker codes in every .vmrk file and in the value column of every events.tsv; earlier versions held recording-specific sequence numbers there.
   - Documented every trial_type and value in events.json and README.md; codes that the source does not describe are marked as such.

@@ -22,13 +22,15 @@ Each participant heard 126 experimental dialogues, preceded by 18 practice items
 
 - Format: BrainVision (`.vhdr`, `.vmrk`, `.eeg`), 32-bit floating point; the source files hold 16-bit integers
 - Channels: 36 (35 EEG and 1 vertical EOG electrode below the left eye), actiCap active electrodes
-- Sampling rate: 500 Hz
+- Sampling rate: 500 Hz. Each recording duration is the number of samples per channel divided by 500, in seconds.
 - Online reference: left mastoid
 - Amplifier band: 10 s time constant (about 0.016 Hz) to 250 Hz, notch off
 
 ## Events
 
 **Mapping rule:** `trial_type` is the source marker type and description, unchanged, and `value` is the number in that description. Source marker `S 11` is `Stimulus/S 11` with value 11, and `S240` is `Stimulus/S240` with value 240. The `.vmrk` files carry the same codes. Versions before 1.0.3 held recording-specific sequence numbers in `value` and in the `.vmrk` files (for example 64 for `S240` in one recording and 65 in another); these have been replaced by the source codes.
+
+For example, in the first recording the old markers `S  2` and `S 64` correspond to source markers `S 11` and `S240`, respectively. The old numbers cannot be used as a common lookup table across recordings.
 
 These codes are described in the source deposit:
 

@@ -2,7 +2,7 @@
   "Name": "EEG data for \"Conversation electrified: ERP correlates of speech act recognition in underspecified utterances\"",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "License": "CC-BY-4.0",
   "Authors": [
     "Gisladottir, Rosa",
