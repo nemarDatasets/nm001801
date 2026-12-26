@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001801-blue)](https://doi.org/10.82901/nemar.nm001801)
+
 # EEG data for "Conversation electrified: ERP correlates of speech act recognition in underspecified utterances"
 
 EEG from 42 participants who listened to short spoken dialogues in Dutch and judged which speech act the second speaker performed. The recordings are continuous and were converted from BrainVision files to BIDS.
