@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG data for \"Conversation electrified: ERP correlates of speech act recognition in underspecified utterances\"",
-  "description": "Continuous EEG recordings from 42 Dutch-speaking participants who listened to short spoken two-utterance dialogues and judged which speech act (answer, offer, or declination) the second speaker performed. The dataset supports investigation of the neural time course of speech act recognition in underspecified utterances. Data were converted from BrainVision to BIDS and include event markers for target utterance onset and conditions.",
-  "methods_description": "EEG was recorded at 500 Hz with 35 actiCap active EEG electrodes and one vertical EOG electrode, referenced online to the left mastoid, with an amplifier band of about 0.016-250 Hz. Participants heard 126 experimental dialogues after 18 practice items and indicated with a mouse click whether the second speaker was answering, offering or declining.",
+  "description": "EEG recordings from 42 Dutch-speaking participants who listened to short spoken two-utterance dialogues and judged which speech act (answer, offer, or declination) the second speaker performed. The dataset supports investigation of the neural correlates of speech act recognition in underspecified utterances. Continuous BrainVision recordings were converted to BIDS with event markers for target utterance onset and speech act condition.",
+  "methods_description": "35 EEG channels plus one vertical EOG channel recorded with actiCap active electrodes at 500 Hz, referenced online to the left mastoid, with an amplifier band of about 0.016 to 250 Hz. Participants heard 126 experimental dialogues after 18 practice items and indicated with a mouse click whether the second speaker was answering, offering or declining.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,7 +28,10 @@
       "term": "language comprehension"
     },
     {
-      "term": "spoken dialogue"
+      "term": "Dutch"
+    },
+    {
+      "term": "conversation"
     }
   ],
   "related_identifiers": [
@@ -59,7 +62,7 @@
     "eeg"
   ],
   "sizes": [
-    "6.90 GB (86 files)"
+    "6.90 GB (43 files)"
   ],
   "formats": [
     ".eeg",
@@ -71,5 +74,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5d4b2c0eaec42285190ef4bf89219a4c708d032f8b05cdad0913c31bd2a391a1"
+  "source_hash": "4bfd037fd10bd8b8f88f6800972662bcf9451da44a022a0945d06c2e8ec97c15"
 }
